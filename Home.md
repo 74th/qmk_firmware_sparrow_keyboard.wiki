@@ -7,7 +7,7 @@ See qmk_firmware documentation for more information
 If you have already checked out the github.com/qmk/qmk_firmware repository, add this repository as a remote sparrow
 
 ```
-git remote add sparrow https://github.com/74th/qmk_firmware_sparrow_keyboard/
+git remote add sparrow https://github.com/74th/qmk_firmware_sparrow_keyboard
 git switch sparrow
 ```
 
