@@ -34,3 +34,16 @@ https://github.com/74th/qmk_firmware_sparrow_keyboard/tree/sparrow/keyboards/spa
 ```
 qmk compile -kb sparrowdial -km default
 ```
+
+## SparrowS v3 (Sparrow62 rev3)
+
+https://github.com/74th/qmk_firmware_sparrow_keyboard/tree/sparrow/keyboards/sparrow62/rev3
+
+To use the additional 4-keys pad, rewrite config.h as follows.
+
+```
+// 右手左側の追加4キーオプション使用時は1にする
+#define USE_RIGHT_4KEYS 1
+```
+
+
