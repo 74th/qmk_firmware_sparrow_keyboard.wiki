@@ -46,4 +46,7 @@ To use the additional 4-keys pad, rewrite config.h as follows.
 #define USE_RIGHT_4KEYS 1
 ```
 
+```
+qmk compile -kb sparrow62/rev3 -km default
+```
 
